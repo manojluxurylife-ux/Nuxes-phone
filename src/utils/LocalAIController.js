@@ -99,7 +99,7 @@ class LocalAIController {
       // 2. Dynamically import Transformers.js (CDN — not bundled to keep APK small)
       this._setState(AI_STATUS.DOWNLOADING, 1, 'Loading AI library…');
       const { pipeline, env } = await import(
-        'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.0.0'
+        'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1'
       );
 
       // 3. Force cache storage (prevents re-download on next open)
